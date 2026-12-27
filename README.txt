@@ -1,4 +1,4 @@
-Verification code for "Threshold graphs cospectral for 2A+cJ: a classification of the parameters" (E. Guzey, A. Sharma).
+Verification code for "Threshold graphs cospectral for 2A+cJ: a classification of the parameters" (E. Guzey, A. Sharma, R. Vaity, S. Loke).
 Requirements: Python 3 with sympy, mpmath, numpy and python-flint, and a C compiler (gcc). Run each command from the
 folder named in it. Every Python script ends with "ALL OK" if its checks pass and stops with an AssertionError otherwise.
 
