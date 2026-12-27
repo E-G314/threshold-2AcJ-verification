@@ -1,0 +1,18 @@
+graphs 32767
+largest class by order: {2: 1, 3: 1, 4: 2, 5: 2, 6: 2, 7: 2, 8: 2, 9: 4, 10: 4, 11: 4, 12: 2, 13: 4, 14: 2, 15: 4, 16: 4}
+k=1 largest class 1 bound 1
+k=2 largest class 2 bound 2
+k=3 largest class 2 bound 2
+k=4 largest class 4 bound 6
+k=5 largest class 4 bound 6
+k=6 largest class 4 bound 20
+k=7 largest class 4 bound 20
+k=8 largest class 4 bound 70
+k=9 largest class 4 bound 70
+k=10 largest class 4 bound 252
+k=11 largest class 4 bound 252
+k=12 largest class 4 bound 924
+k=13 largest class 4 bound 924
+k=14 largest class 2 bound 3432
+k=15 largest class 2 bound 3432
+ALL OK
